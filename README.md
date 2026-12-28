@@ -5,7 +5,7 @@
   <strong>Host Black Ops II Multiplayer and Zombies on Unbound Network Crossplay</strong>
 </p>
 <p align="center">
-  <a href="https://github.com/Unbound-Project/UNC-Dedicated-Server/releases/download/v1.0.1/UNC-Dedicated-Windows-1.0.1.zip"><strong>Download for Windows · 1.0.1 · 21.1 MiB</strong></a><br>
+  <a href="https://github.com/Unbound-Project/UNC-Dedicated-Server/releases/download/v1.1.0/UNC-Dedicated-Windows-1.1.0.zip"><strong>Download for Windows · 1.1.0 · 21.1 MiB</strong></a><br>
   <a href="HOSTING.txt">Full hosting guide</a> &nbsp; / &nbsp;
   <a href="https://github.com/Unbound-Project/UNC-Dedicated-Server/releases">Releases</a> &nbsp; / &nbsp;
   <a href="https://discord.gg/qvZuWUaZwp">Get help on Discord</a>
@@ -59,6 +59,8 @@ For regular Multiplayer, turn off **Mapvote** and check **Repeat the current map
 *This preview uses sample players and counts.*
 
 The first two counters show activity across UNC. **Active players** and **Avg. ping** belong to your server. Only people appear in the roster. Bots still occupy seats, so three bots on an otherwise empty 12-slot server leave nine places open.
+
+The server checks for incoming packets up to 200 times a second. The game tick rate stays the same. Players can join with their current UNC clients.
 
 ## Run it your way
 

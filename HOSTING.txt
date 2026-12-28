@@ -1,5 +1,5 @@
 UNC Dedicated Server
-Unbound Network Crossplay  |  Windows 10 and 11, 64-bit  |  1.0.1
+Unbound Network Crossplay  |  Windows 10 and 11, 64-bit  |  1.1.0
 https://unc-bo2.fun/
 
 If you just want to get a game going, start here. You can host Multiplayer
@@ -122,6 +122,11 @@ a minute while the panel is visible. The roster on Players shows the
 people actively playing on this server. Ping is measured to your server.
 An older client may show Unknown for its platform. A dash means there
 isn't a usable ping reading yet.
+
+The server checks for incoming messages up to 200 times a second. This
+helps it answer packets sooner. It keeps the normal game tick rate and
+works with existing UNC clients. Distance and connection quality still
+affect the ping you see.
 
 If everyone starts lagging at once, check the host's upload traffic and
 try a wired connection. If only a few players see high ping, compare their
