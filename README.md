@@ -5,7 +5,7 @@
   <strong>Host Black Ops II Multiplayer and Zombies on Unbound Network Crossplay</strong>
 </p>
 <p align="center">
-  <a href="https://github.com/Unbound-Project/UNC-Dedicated-Server/releases/download/v1.0.0/UNC-Dedicated-Windows-1.0.0.zip"><strong>Download for Windows · 1.0 · 21.1 MiB</strong></a><br>
+  <a href="https://github.com/Unbound-Project/UNC-Dedicated-Server/releases/download/v1.0.1/UNC-Dedicated-Windows-1.0.1.zip"><strong>Download for Windows · 1.0.1 · 21.1 MiB</strong></a><br>
   <a href="HOSTING.txt">Full hosting guide</a> &nbsp; / &nbsp;
   <a href="https://github.com/Unbound-Project/UNC-Dedicated-Server/releases">Releases</a> &nbsp; / &nbsp;
   <a href="https://discord.gg/qvZuWUaZwp">Get help on Discord</a>
@@ -45,6 +45,12 @@ Both are built into the EXE and switched off on a fresh profile. Stop the server
 * **Mapvote** lets players vote at the end of a Multiplayer or Zombies match. The first entry in your rotation starts the server. Add a few more installed maps to give people a choice.
 
 Turn both off before loading a full mod. For your own GSC packs, see [Custom scripts and full mods](HOSTING.txt).
+
+## Keep the group together
+
+Some clients need to rejoin when the map changes. If that happens, open the server browser and select the same server. It stays online even when the last player leaves.
+
+For regular Multiplayer, turn off **Mapvote** and check **Repeat the current map until the server is empty** on the **Server** tab. Your group can play another round without reloading the map. The rotation picks up at the next round change with no players connected. Bots can stay.
 
 ## See who's playing
 

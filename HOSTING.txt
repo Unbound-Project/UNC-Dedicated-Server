@@ -1,5 +1,5 @@
 UNC Dedicated Server
-Unbound Network Crossplay  |  Windows 10 and 11, 64-bit  |  1.0
+Unbound Network Crossplay  |  Windows 10 and 11, 64-bit  |  1.0.1
 https://unc-bo2.fun/
 
 If you just want to get a game going, start here. You can host Multiplayer
@@ -62,6 +62,22 @@ Server browser
   the server starts again at the top. Next map skips ahead and Restart map
   starts the current map over. Both interrupt the current game.
 
+Keeping a group together
+  Some clients still have the previous map loaded when the next one starts.
+  If you see a map or config string error, reopen the server browser and
+  join the same server. The host can stay running even if everyone leaves.
+
+  For regular Multiplayer, turn off Mapvote and go to Server. Check
+  "Repeat the current map until the server is empty" before you start.
+  While a player is connected, the next round uses the same map and mode.
+  Next map also repeats the current round while anyone is connected.
+  At the first rotation with no players, the server picks up where it
+  left off. Bots don't hold the map.
+
+  Leave the box clear for a normal rotation. Find Match, Mapvote and
+  Zombies keep their own map selection. Replaying the same Multiplayer
+  map and mode uses a fast restart when possible.
+
 Find Match
   Turn on "Host matchmaking through Find Match" and open Matchmaking.
   For Multiplayer, click Refresh playlists and choose a current playlist.
@@ -106,6 +122,11 @@ a minute while the panel is visible. The roster on Players shows the
 people actively playing on this server. Ping is measured to your server.
 An older client may show Unknown for its platform. A dash means there
 isn't a usable ping reading yet.
+
+If everyone starts lagging at once, check the host's upload traffic and
+try a wired connection. If only a few players see high ping, compare their
+readings on Wi-Fi and mobile data in the same match. A server closer to
+the group can help when the route itself is long.
 
 Bots still take up slots in the server browser. For example, if three bots
 are playing on an otherwise empty 12-slot server, the browser shows 3/12.
