@@ -19,7 +19,7 @@ Want to keep a Zombies server open for your friends while you run a public Multi
 
 ## Get your first map running
 
-1. **Extract the ZIP** to a short path outside the game, such as `D:\UNC-Server-Manager`. Open **UNC-Server-Manager.exe**.
+1. **Extract the ZIP** to a short path outside the game, such as `C:\UNC-Server-Manager`. Open **UNC-Server-Manager.exe**.
 2. **Choose your game folder.** On **Server**, click **Browse** and select the folder containing `zone` and `sound`. Give your server a name and choose Multiplayer or Zombies.
 3. **Pick the first map.** Open **Map rotation**, select the map and mode, then click **Add selected modes**. Raid with Team Deathmatch is a good place to start for Multiplayer.
 4. **Click Start server** and wait for **Map ready**. Ask a friend to look for the name you picked in the UNC server browser.
