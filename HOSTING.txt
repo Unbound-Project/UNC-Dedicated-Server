@@ -1,0 +1,225 @@
+UNC Dedicated Server
+Unbound Network Crossplay  |  Windows 10 and 11, 64-bit  |  1.0 RC2
+https://unc-bo2.fun/
+
+If you just want to get a game going, start here. You can host Multiplayer
+or Zombies from the PC installation you already play on. You can even run
+both at once. Each server gets its own settings and port.
+
+Your first server
+-----------------
+
+1. Extract the entire ZIP. Pick a short path you can write to, such as
+   D:\UNC-Server-Manager. Keep it outside the game folder. Open
+   UNC-Server-Manager.exe from the extracted folder.
+
+2. On Server, click Browse and pick your Black Ops II installation. Choose
+   the folder that contains zone and sound. If you're looking at a list of
+   .ff files, go back up a folder.
+
+3. Give the server a name, choose Multiplayer or Zombies and set a player
+   limit. Leave the port at 4976 unless something else already uses it.
+   New servers appear in the UNC browser by default. For a first run on
+   your own PC, you can clear "List in the UNC server browser" before
+   starting. You can turn it back on whenever the server is stopped.
+
+4. Open Map rotation. Pick an installed map, select a game mode and click
+   Add selected modes. Remove any entries you don't want. For a quick MP
+   test, try Raid with Team Deathmatch.
+
+5. Click Start server. The manager saves your settings and starts the game
+   in the background. Wait for Map ready, then check the map and mode at
+   the bottom of the window. To make sure people can join, ask a friend
+   on another connection to look for your server in the UNC browser.
+
+Leave the manager open while you host. Click Stop before changing settings.
+Closing a running profile stops that server. To run without a window, see
+"Running without the manager window" below.
+
+
+What you need
+-------------
+
+Use a complete, licensed PC installation with the maps you plan to host.
+The manager needs binkw32.dll, localization.txt, localization_mp.txt and
+localization_zm.txt in the game folder. Game maps and DLC are not included.
+You don't need to install Python or sign into Steam to run the server.
+
+The manager EXE includes the server runtime, Bot Warfare and Mapvote.
+Give it a few seconds to unpack when you open it. Windows needs space in
+your temporary folder while it runs. Keep the server on a local NTFS drive.
+When you start a profile the manager creates its working files, links to
+the large game folders and saves your settings beside the EXE. You only
+need one game installation, even if you host several servers.
+
+
+Choose how players find you
+---------------------------
+
+Server browser
+  Use this for a regular server with a name and a map rotation you choose.
+  Click Move up or Move down to arrange the queue. After the last entry,
+  the server starts again at the top. Next map skips ahead and Restart map
+  starts the current map over. Both interrupt the current game.
+
+Find Match
+  Turn on "Host matchmaking through Find Match" and open Matchmaking.
+  For Multiplayer, click Refresh playlists and choose a current playlist.
+  For Zombies, choose the map, mode and starting location. Matchmaking
+  requires a listing and uses the selected playlist or Zombies settings.
+  It leaves Bot Warfare, Mapvote, custom scripts and full mods off.
+
+  If the playlist changes while people are playing, the server checks for
+  the new rotation between rounds. If you choose Project Kennel, make
+  sure the host and players have the matching content installed first.
+
+
+Bot Warfare and Mapvote
+-----------------------
+
+Both are included. They start out switched off. You can use either one
+on its own or enable both for a regular Multiplayer server. Stop the
+server before changing them and click Start server to apply your choices.
+
+Bot Warfare (Multiplayer only)
+  Open Bot Warfare and check Enable Bot Warfare. A good starting point is
+  a 12-slot server with Target population set to 6, Fill mode set to
+  Players + bots and Bots yield slots to players turned on. With two
+  people playing, the script aims for four bots. If no bots appear, check
+  Target population first. A value of zero turns automatic filling off.
+
+Mapvote (Multiplayer and Zombies)
+  Open Mapvote and check Enable Mapvote. Choose the maps and modes to
+  offer in Map rotation. The first entry starts the server. At the end of
+  a match, players vote on the next one. Turn Mapvote off to go back to
+  playing the list in order. Only add maps you have installed.
+
+Avoid running a second voting script alongside Mapvote. Turn off both
+features before loading a full mod.
+
+
+Players and Live log
+--------------------
+
+The UNC totals show activity across the network. They refresh about once
+a minute while the panel is visible. The roster on Players shows the
+people actively playing on this server. Ping is measured to your server.
+An older client may show Unknown for its platform. A dash means there
+isn't a usable ping reading yet.
+
+Bots still take up slots in the server browser. For example, if three bots
+are playing on an otherwise empty 12-slot server, the browser shows 3/12.
+The Players tab shows no human players and nine open seats.
+
+Use Live log to follow startup and map changes. If a map won't load, look
+for the first error after its name. When asking for help, include the map,
+mode, server version and relevant lines. Remove player details, addresses
+and any private information before posting logs.
+
+
+Hosting more than one server
+----------------------------
+
+Click + New server to copy your current setup. Use a short profile name
+such as zombies-town. The manager suggests a different UDP port. Check
+the new name, listing setting and rotation before you start it.
+
+For example, you can leave Multiplayer on 4976 and run Zombies on 4977.
+Each profile opens in its own window. They share game files, but each
+running server still needs its own memory and CPU time.
+
+
+Running without the manager window
+----------------------------------
+
+Save the profile with Save setup or Ctrl+S. Close its window, then run
+START_HEADLESS.bat. To stop it, run STOP_HEADLESS.bat. Double-clicking
+either file uses the default profile.
+
+For a named profile, open Command Prompt in the manager folder and use
+these commands when you want to start and stop it.
+
+    START_HEADLESS.bat zombies-town
+    STOP_HEADLESS.bat zombies-town
+
+In Windows Task Scheduler, choose UNC-Server-Manager.exe as the program
+and use --headless --profile zombies-town as the arguments. Set "Start in"
+to the extracted manager folder. Use --autostart instead of --headless
+if you want the manager window to open too.
+
+Keep the host PC awake. The restart option retries an unexpected game
+exit up to three times in ten minutes. After a restart, players need to
+reconnect. If you stop the server yourself, it stays stopped.
+
+
+Custom scripts and full mods
+----------------------------
+
+For a full mod, put its folder in your game's mods folder and select it
+under Mods & scripts. Check that players have any required content.
+
+For a script pack, create a folder under script-packs. For example,
+script-packs\my-pack\scripts\mp\example.gsc loads in Multiplayer. Use zm
+for Zombies. Enter my-pack in Script packs. Separate multiple pack names
+with commas. See script-packs\README.txt for compiler details.
+
+Only load mods and scripts you trust. The manager rebuilds the instance
+scripts folder when you start the server, so keep your originals in
+script-packs. The built-in Bot Warfare and Mapvote scripts are ready to use.
+
+
+If something goes wrong
+-----------------------
+
+I see Map ready but my friend can't join.
+  Check the listing box, game mode and any required mods. Map ready means
+  the game answered on your PC. If people outside your home can't connect,
+  check that Windows Firewall allows this server's UDP port on the network
+  you use. If your router needs a manual rule, forward that same UDP port
+  to the host PC's local address. Repeat for each additional server port.
+  Leave other ports alone. An unlisted game can still accept direct joins.
+
+The port is busy.
+  Stop the other profile or choose another port. A game client running on
+  the same PC can use the port too. Check the port again after a restart.
+
+Windows says Access denied or a file is missing.
+  Extract the whole ZIP to a writable local NTFS folder. Avoid Program
+  Files, cloud-synced folders and paths containing + or a semicolon.
+  Check the selected game folder and make sure the map content is installed.
+
+The server closed or headless mode didn't start.
+  Look for manager-error.log and server-output.log beside the manager.
+  For a named profile, look in profiles\<name>. Try one installed map
+  with custom scripts and mods off, then bring them back one at a time.
+
+
+Updating or moving your server
+------------------------------
+
+Stop all profiles and back up server.json, writable, your named profiles'
+settings and your own script-packs. Extract the new release into a fresh
+folder. Copy those settings and your own content back to the matching
+locations, then check the game path, port and listing before starting.
+
+Leave the generated instance folders behind. They contain links to your
+actual game files. Deleting game content through those links can delete
+it from your installation.
+
+
+Credits and help
+----------------
+
+Unbound Network Crossplay is developed and maintained by tonytrawl
+(ToeKnee) with contributions from the Requiem team.
+
+Bot Warfare by INeedGames / ineedbots. Mapvote by Resxt, with credits to
+LastDemon99 and DoktorSAS. See NOTICES.txt for project links, versions
+and library notices.
+
+UNC-LICENSE.txt covers the original UNC materials in this release. Keep
+the license and notices with any copies you share. The game, mods and
+third-party libraries have their own terms.
+
+For project news, supported platforms and community links, visit
+https://unc-bo2.fun/
