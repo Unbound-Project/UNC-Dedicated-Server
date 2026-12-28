@@ -1,5 +1,5 @@
 UNC Dedicated Server
-Unbound Network Crossplay  |  Windows 10 and 11, 64-bit  |  1.0 RC2
+Unbound Network Crossplay  |  Windows 10 and 11, 64-bit  |  1.0
 https://unc-bo2.fun/
 
 If you just want to get a game going, start here. You can host Multiplayer
@@ -10,7 +10,7 @@ Your first server
 -----------------
 
 1. Extract the entire ZIP. Pick a short path you can write to, such as
-   D:\UNC-Server-Manager. Keep it outside the game folder. Open
+   C:\UNC-Server-Manager. Keep it outside the game folder. Open
    UNC-Server-Manager.exe from the extracted folder.
 
 2. On Server, click Browse and pick your Black Ops II installation. Choose

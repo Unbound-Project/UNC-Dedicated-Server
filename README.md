@@ -5,9 +5,9 @@
   <strong>Host Black Ops II Multiplayer and Zombies on Unbound Network Crossplay</strong>
 </p>
 <p align="center">
-  <a href="https://github.com/Unbound-Project/UNC-Dedicated-Server/raw/refs/heads/main/downloads/UNC-Dedicated-Windows-1.0.0-rc2.zip"><strong>Download for Windows · 1.0 RC2 · 21.1 MiB</strong></a><br>
+  <a href="https://github.com/Unbound-Project/UNC-Dedicated-Server/releases/download/v1.0.0/UNC-Dedicated-Windows-1.0.0.zip"><strong>Download for Windows · 1.0 · 21.1 MiB</strong></a><br>
   <a href="HOSTING.txt">Full hosting guide</a> &nbsp; / &nbsp;
-  <a href="downloads/SHA256SUMS.txt">SHA-256</a> &nbsp; / &nbsp;
+  <a href="https://github.com/Unbound-Project/UNC-Dedicated-Server/releases">Releases</a> &nbsp; / &nbsp;
   <a href="https://discord.gg/qvZuWUaZwp">Get help on Discord</a>
 </p>
 
@@ -96,16 +96,6 @@ Stop every profile. Back up `server.json`, `writable`, each named profile's sett
 Leave the generated `instance` folders behind. They contain links into the actual game installation.
 
 </details>
-
-## About this release
-
-**1.0 RC2** is a Windows release candidate. The manager, both server runtimes, artwork and compiled Bot Warfare and Mapvote scripts now ship inside one executable. The ZIP also contains the [hosting guide](HOSTING.txt), headless shortcuts, a script pack guide, the [UNC license](LICENSE) and [third-party notices](THIRD_PARTY.md).
-
-The executable is unsigned. To check your download, compare the result below with the [published checksum](downloads/SHA256SUMS.txt).
-
-```powershell
-Get-FileHash .\UNC-Dedicated-Windows-1.0.0-rc2.zip -Algorithm SHA256
-```
 
 ---
 
